@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MONO313 DEV · 개발자 테스트 홈</title>
-<meta name="description" content="mono313 게임 개발자(테스트) 버전 모음 — Slot Animals DEV와 Vampire Attack DEV.">
+<meta name="description" content="mono313 게임 개발자(테스트) 버전 모음 — Apex Animals DEV와 Vampire Attack DEV.">
 <meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
@@ -28,10 +31,10 @@ a.card b em{font-style:normal;font-size:10px;letter-spacing:.1em;color:#7f9c8c;m
 a.card .kind{font-size:10px;line-height:1.45;color:#7f9c8c;margin-bottom:9px}
 a.card .tests{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
 a.card .tests i{font-style:normal;font-size:10px;line-height:1.2;padding:3px 5px;border-radius:3px;background:#13291f;color:#a9d8bf;border:1px solid #1d4132}
-a.card.slot{border-color:#1d3b52}
-a.card.slot .tag{color:#66c8ff;border-color:#22536f}
+a.card.slot{border-color:#5c3b12;background:radial-gradient(120% 120% at 0% 0%,#24150a 0%,#0d1c28 55%,#0b1822 100%)}
+a.card.slot .tag{color:#ffc94d;border-color:#7a5216}
 a.card.slot .tests i{background:#122232;color:#a6cfe8;border-color:#1d3b52}
-a.card.slot:hover,a.card.slot:focus{border-color:#66c8ff;background:#0e1d29}
+a.card.slot:hover,a.card.slot:focus{border-color:#ffb02e;background:#0f1c2a;box-shadow:0 0 18px rgba(255,150,40,.25)}
 a.card.vamp{border-color:#40202a}
 a.card.vamp .tag{color:#ff6f8d;border-color:#5e2534}
 a.card.vamp .tests i{background:#241318;color:#f0b4c1;border-color:#40202a}
@@ -39,9 +42,21 @@ a.card.vamp:hover,a.card.vamp:focus{border-color:#ff6f8d;background:#1d0f13}
 footer{margin-top:16px;text-align:center;font-size:11px;line-height:1.8;color:#5f7a6c}
 footer a{color:#9fd8bb}
 .warn{margin:14px 0 0;padding:9px 11px;border-left:2px solid #2c6b4c;background:#0a1511;font-size:11px;line-height:1.6;color:#7f9c8c}
+
+/* ===== APEX ANIMALS 로고(개발자 카드): 골드→플레임 그라데이션 + 검정 외곽선 + 3D 섀도 + 글로우 ===== */
+a.card b.apex-b{display:block;margin-bottom:5px;line-height:1}
+a.card b .apex-title{position:relative;display:block;isolation:isolate;font-family:"Pixelify Sans","NeoDunggeunmo",ui-monospace,monospace;font-weight:700;font-size:clamp(23px,7.6vw,32px);line-height:1.04;letter-spacing:.05em;text-transform:uppercase;color:transparent;white-space:nowrap;filter:drop-shadow(0 2px 0 #5e1508) drop-shadow(0 4px 0 #200504) drop-shadow(0 0 8px rgba(255,150,40,.42))}
+a.card b .apex-title.apex-title2{font-size:clamp(16px,5.2vw,22px);line-height:1.12;letter-spacing:.09em}
+a.card b .apex-title::before,a.card b .apex-title::after{content:attr(data-text);position:absolute;left:0;right:0;top:0;line-height:inherit;letter-spacing:inherit;white-space:nowrap;pointer-events:none}
+a.card b .apex-title::before{z-index:-2;color:#170604;-webkit-text-stroke:5px #170604}
+a.card b .apex-title.apex-title2::before{-webkit-text-stroke:4px #170604}
+a.card b .apex-title::after{z-index:-1;color:transparent;background-image:linear-gradient(180deg,#fffdf2 0%,#fff3b4 14%,#ffd543 36%,#ffa41c 60%,#ff5a10 82%,#c4141c 100%);-webkit-background-clip:text;background-clip:text}
+a.card b .apex-title.apex-title2::after{background-image:linear-gradient(180deg,#fffbe4 0%,#ffe98a 16%,#ffbd2c 42%,#ff7d14 66%,#f23612 86%,#8c0b12 100%);-webkit-background-clip:text;background-clip:text}
 @media (max-width:380px){
   a.card{padding:12px 10px}
   a.card b{font-size:13px}
+  a.card b .apex-title{font-size:clamp(20px,6.6vw,26px)}
+  a.card b .apex-title.apex-title2{font-size:clamp(14px,4.6vw,18px)}
   a.card .kind{font-size:9.5px}
 }
 </style>
@@ -59,9 +74,9 @@ footer a{color:#9fd8bb}
   <div class="grid">
     <a class="card slot" href="https://mono313.github.io/slot-official-animals/dev.html">
       <span class="tag">DEV</span>
-      <span class="emo">🎰</span>
-      <b>Slot Animals <em>(DEV)</em></b>
-      <span class="kind">슬롯으로 동물을 소환하는 픽셀 RPG<br>개발자 버전</span>
+      <span class="emo">👑</span>
+      <b class="apex-b"><span class="apex-title" data-text="Apex">Apex</span><span class="apex-title apex-title2" data-text="Animals">Animals</span></b>
+      <span class="kind">소환 릴로 동물 친구를 불러 숲을 지키는 픽셀 RPG<br>개발자 버전</span>
       <span class="tests"><i>재화</i><i>무적</i><i>웨이브</i><i>도감</i></span>
     </a>
     <a class="card vamp" href="https://mono313.github.io/Official.vampire-attck/dev.html">
