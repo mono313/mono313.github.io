@@ -32,6 +32,15 @@ a.card b .apex-title{position:relative;display:inline-block;isolation:isolate;fo
 a.card b .apex-title::before,a.card b .apex-title::after{content:attr(data-text);position:absolute;left:0;right:0;top:0;line-height:inherit;letter-spacing:inherit;white-space:nowrap;pointer-events:none}
 a.card b .apex-title::before{z-index:-2;color:#170604;-webkit-text-stroke:5px #170604}
 a.card b .apex-title::after{z-index:-1;color:transparent;background-image:linear-gradient(180deg,#fffdf2 0%,#fff3b4 14%,#ffd543 34%,#ffa41c 58%,#ff5a10 80%,#c4141c 100%);-webkit-background-clip:text;background-clip:text}
+
+/* ===== Vampire Attack 카드: 핏빛 크림슨 3D 픽셀 로고(아이보리→스칼렛/엠버→크림슨→다크 버건디) ===== */
+a.card.vamp{border-color:#5a1626;background:radial-gradient(120% 140% at 0% 0%,#2c0a14 0%,#1b0d1a 46%,#120b16 100%)}
+a.card.vamp:hover,a.card.vamp:focus{border-color:#ff4d6d;box-shadow:0 0 20px rgba(255,60,90,.32)}
+a.card b .vamp-title{position:relative;display:inline-block;isolation:isolate;font-family:"Pixelify Sans","NeoDunggeunmo",ui-monospace,monospace;font-weight:700;font-size:clamp(19px,6.2vw,26px);line-height:1.12;letter-spacing:.04em;text-transform:uppercase;color:transparent;white-space:nowrap;filter:drop-shadow(0 2px 0 #7c0c1e) drop-shadow(0 4px 0 #3a0410) drop-shadow(0 0 8px rgba(255,45,75,.5))}
+a.card b .vamp-title::before,a.card b .vamp-title::after{content:attr(data-text);position:absolute;left:0;right:0;top:0;line-height:inherit;letter-spacing:inherit;white-space:nowrap;pointer-events:none}
+a.card b .vamp-title::before{z-index:-2;color:#180206;-webkit-text-stroke:5px #180206}
+a.card b .vamp-title::after{z-index:-1;color:transparent;background-image:linear-gradient(180deg,#fffaf0 0%,#ffe4dc 12%,#ffb3b8 24%,#ff3652 46%,#ff5a3c 54%,#e0143a 66%,#9a0b24 82%,#4a0312 100%);-webkit-background-clip:text;background-clip:text}
+@media (max-width:380px){a.card b .vamp-title{font-size:clamp(17px,5.9vw,22px)}}
 </style>
 </head>
 <body>
@@ -39,7 +48,7 @@ a.card b .apex-title::after{z-index:-1;color:transparent;background-image:linear
   <h1>mono313 games</h1>
   <p class="sub">픽셀 게임 두 개 · made by mono313</p>
   <a class="card apex" href="https://mono313.github.io/slot-official-animals/"><b><span class="emo" aria-hidden="true">👑</span><span class="apex-title" data-text="Apex Animals">Apex Animals</span></b><span>소환 릴로 동물 친구를 불러 숲을 지키는 턴제 픽셀 RPG</span></a>
-  <a class="card" href="https://mono313.github.io/Official.vampire-attck/"><b>🧛 Vampire Attack</b><span>밤이 오면 피가 뛴다 — 뱀파이어 서바이벌 스타일 생존 액션</span></a>
+  <a class="card vamp" href="https://mono313.github.io/Official.vampire-attck/"><b><span class="emo" aria-hidden="true">🧛</span><span class="vamp-title" data-text="Vampire Attack">Vampire Attack</span></b><span>밤이 오면 피가 뛴다 — 뱀파이어 서바이벌 스타일 생존 액션</span></a>
   <footer>© 2026 mono313 · <a href="https://github.com/mono313">github.com/mono313</a></footer>
 </main>
 </body>

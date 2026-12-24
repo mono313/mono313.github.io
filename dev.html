@@ -35,10 +35,10 @@ a.card.slot{border-color:#5c3b12;background:radial-gradient(120% 120% at 0% 0%,#
 a.card.slot .tag{color:#ffc94d;border-color:#7a5216}
 a.card.slot .tests i{background:#122232;color:#a6cfe8;border-color:#1d3b52}
 a.card.slot:hover,a.card.slot:focus{border-color:#ffb02e;background:#0f1c2a;box-shadow:0 0 18px rgba(255,150,40,.25)}
-a.card.vamp{border-color:#40202a}
+a.card.vamp{border-color:#5a1626;background:radial-gradient(120% 120% at 0% 0%,#2a0a14 0%,#170c1a 55%,#120a16 100%)}
 a.card.vamp .tag{color:#ff6f8d;border-color:#5e2534}
 a.card.vamp .tests i{background:#241318;color:#f0b4c1;border-color:#40202a}
-a.card.vamp:hover,a.card.vamp:focus{border-color:#ff6f8d;background:#1d0f13}
+a.card.vamp:hover,a.card.vamp:focus{border-color:#ff4d6d;background:#1d0c14;box-shadow:0 0 18px rgba(255,60,90,.28)}
 footer{margin-top:16px;text-align:center;font-size:11px;line-height:1.8;color:#5f7a6c}
 footer a{color:#9fd8bb}
 .warn{margin:14px 0 0;padding:9px 11px;border-left:2px solid #2c6b4c;background:#0a1511;font-size:11px;line-height:1.6;color:#7f9c8c}
@@ -52,11 +52,23 @@ a.card b .apex-title::before{z-index:-2;color:#170604;-webkit-text-stroke:5px #1
 a.card b .apex-title.apex-title2::before{-webkit-text-stroke:4px #170604}
 a.card b .apex-title::after{z-index:-1;color:transparent;background-image:linear-gradient(180deg,#fffdf2 0%,#fff3b4 14%,#ffd543 36%,#ffa41c 60%,#ff5a10 82%,#c4141c 100%);-webkit-background-clip:text;background-clip:text}
 a.card b .apex-title.apex-title2::after{background-image:linear-gradient(180deg,#fffbe4 0%,#ffe98a 16%,#ffbd2c 42%,#ff7d14 66%,#f23612 86%,#8c0b12 100%);-webkit-background-clip:text;background-clip:text}
+/* ===== VAMPIRE ATTACK 로고(개발자 카드): 핏빛 크림슨 그라데이션 + 검정 외곽선 + 3D 섀도 + 글로우 ===== */
+a.card b.vamp-b{display:block;margin-bottom:5px;line-height:1}
+a.card b .vamp-title{position:relative;display:block;isolation:isolate;font-family:"Pixelify Sans","NeoDunggeunmo",ui-monospace,monospace;font-weight:700;font-size:clamp(21px,6.9vw,29px);line-height:1.04;letter-spacing:.05em;text-transform:uppercase;color:transparent;white-space:nowrap;filter:drop-shadow(0 2px 0 #7c0c1e) drop-shadow(0 4px 0 #3a0410) drop-shadow(0 0 8px rgba(255,45,75,.5))}
+a.card b .vamp-title.vamp-title2{font-size:clamp(16px,5.0vw,21px);line-height:1.14;letter-spacing:.14em}
+a.card b .vamp-title::before,a.card b .vamp-title::after{content:attr(data-text);position:absolute;left:0;right:0;top:0;line-height:inherit;letter-spacing:inherit;white-space:nowrap;pointer-events:none}
+a.card b .vamp-title::before{z-index:-2;color:#180206;-webkit-text-stroke:5px #180206}
+a.card b .vamp-title.vamp-title2::before{-webkit-text-stroke:4px #180206}
+a.card b .vamp-title::after{z-index:-1;color:transparent;background-image:linear-gradient(180deg,#fffaf0 0%,#ffe4dc 12%,#ffb3b8 24%,#ff3652 44%,#ff5a3c 52%,#e0143a 64%,#9a0b24 80%,#4a0312 100%);-webkit-background-clip:text;background-clip:text}
+a.card b .vamp-title.vamp-title2::after{background-image:linear-gradient(180deg,#fff6e4 0%,#ffd2b8 14%,#ff9a80 28%,#ff5a48 46%,#f0303e 60%,#c01230 74%,#7a081e 88%,#3a0210 100%);-webkit-background-clip:text;background-clip:text}
+a.card.vamp .devMark{font-style:normal;font-size:9px;letter-spacing:.08em;color:#ff8ea3}
 @media (max-width:380px){
   a.card{padding:12px 10px}
   a.card b{font-size:13px}
   a.card b .apex-title{font-size:clamp(20px,6.6vw,26px)}
   a.card b .apex-title.apex-title2{font-size:clamp(14px,4.6vw,18px)}
+  a.card b .vamp-title{font-size:clamp(19px,6.4vw,25px)}
+  a.card b .vamp-title.vamp-title2{font-size:clamp(14px,4.6vw,18px)}
   a.card .kind{font-size:9.5px}
 }
 </style>
@@ -82,8 +94,8 @@ a.card b .apex-title.apex-title2::after{background-image:linear-gradient(180deg,
     <a class="card vamp" href="https://mono313.github.io/Official.vampire-attck/dev.html">
       <span class="tag">DEV</span>
       <span class="emo">🧛</span>
-      <b>Vampire Attack <em>(DEV)</em></b>
-      <span class="kind">뱀파이어 서바이벌 스타일 생존 액션<br>개발자 버전</span>
+      <b class="vamp-b"><span class="vamp-title" data-text="Vampire">Vampire</span><span class="vamp-title vamp-title2" data-text="Attack">Attack</span></b>
+      <span class="kind">뱀파이어 서바이벌 스타일 생존 액션<br>개발자 버전 <em class="devMark">(DEV)</em></span>
       <span class="tests"><i>피</i><i>캐릭터 100종</i><i>무적</i><i>보스</i><i>레벨업</i></span>
     </a>
   </div>
